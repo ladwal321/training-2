@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* Buttons */
+  .primary-btn {
+    @apply bg-black/40 text-white font-semibold py-3 px-6 rounded-md hover:bg-black/60 duration-300;
+  }
+
+  /* Tabs */
+  .primary-tab {
+    @apply bg-black/40 text-white font-semibold py-2 px-4 rounded-md hover:bg-black/60 duration-300;
+  }
+}
+
+@layer utilities {
+  .drop-shadow {
+    filter: drop-shadow(-6px 8px 15px rgba(0, 0, 0, 0.2));
+  }
+}
