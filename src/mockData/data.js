@@ -8,7 +8,6 @@ export const NavbarMenu = [
   { id: 5, title: "Contact", link: "#contact", scroll: true },
 ];
 
-
 // src/mockData/data.js
 import YogaImg from "../assets/Yoga.jpg"; 
 import GymImg from "../assets/GYM.jpg"; 
